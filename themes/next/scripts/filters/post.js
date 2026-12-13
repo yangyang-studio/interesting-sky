@@ -5,9 +5,11 @@
 hexo.extend.filter.register('after_post_render', data => {
   const { config } = hexo;
   const theme = hexo.theme.config;
-  if (!theme.exturl && !theme.lazyload) return;
   if (theme.lazyload) {
     data.content = data.content.replace(/(<img[^>]*) src=/img, '$1 data-src=');
+  } else {
+    // Native lazy loading also covers the raw HTML images in older posts.
+    data.content = data.content.replace(/<img\b(?![^>]*\sloading\s*=)/gi, '<img loading="lazy"');
   }
   if (theme.exturl) {
     const url = require('url');

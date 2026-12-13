@@ -43,21 +43,6 @@
 {%- endif %}
 
 <link rel="stylesheet" href="{{ url_for(theme.css) }}/main.css">
-<link rel="stylesheet" media="all" href="//cdnjs.cloudflare.com/ajax/libs/Han/3.2.7/han.min.css">
-<style>
-.fa {
-    font-family: "FontAwesome" !important; /* 或 Font Awesome 6 的对应名称 */
-    font-weight: 300 !important; /*  或 Font Awesome 6 的对应权重 */
-    font-style: normal !important;
-    display: inline-block !important;
-}
-</style>
-<script src="//cdnjs.cloudflare.com/ajax/libs/Han/3.2.7/han.min.js" defer ></script>
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    Han( document.body ).render();
-  });
-</script>
 {{ next_font() }}
 
 {%- set font_awesome_uri = theme.vendors.fontawesome or next_vendors('font-awesome/css/font-awesome.min.css') %}

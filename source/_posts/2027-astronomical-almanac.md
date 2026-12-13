@@ -13,5 +13,10 @@ date: 2026-12-03 22:34:17
 </p>
 
 <p style="text-align: center;">
-  <a href="https://www.interesting-sky.com/images/2027-astronomical-almanac.png" target="_blank" rel="noopener"><img src="https://www.interesting-sky.com/images/2027-astronomical-almanac.png" alt="2027天文年历。按北京时间标示全年晨昏、月相和主要天体的升起、中天及落下时刻。" loading="lazy"/></a>
+  <a href="https://www.interesting-sky.com/images/2027-astronomical-almanac.png" target="_blank" rel="noopener">
+    <picture>
+      <source type="image/webp" srcset="https://www.interesting-sky.com/images/2027-astronomical-almanac-preview.webp">
+      <img src="https://www.interesting-sky.com/images/2027-astronomical-almanac.png" width="1600" height="2496" style="height: auto" alt="2027天文年历。按北京时间标示全年晨昏、月相和主要天体的升起、中天及落下时刻。" loading="eager" fetchpriority="high">
+    </picture>
+  </a>
 </p>
