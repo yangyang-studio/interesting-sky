@@ -130,6 +130,7 @@ menu:
   2026年日月食: /2026-eclipse/ || fab fa-moon-o
   2026年月相日历: /2026-lunar-chiaroscuro/ || fab fa-moon-o
   2001-2050年日食覆盖范围: /eclipse2001-2050/ || fab fa-moon-o
+  日食路径图: /eclipse-calendar/ || fab fa-map
   IAU流星雨中文名: /list-of-all-meteor-showers/ || fab fa-list
   IAU周期彗星编号: https://www.minorplanetcenter.net/iau/lists/PeriodicCodes.html || fab fa-list
   小行星轨道数据: https://www.astorb.com/ || fab fa-database
