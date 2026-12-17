@@ -7,3 +7,7 @@ public/
 .deploy*/
 _multiconfig.yml
 AGENT.md
+
+# Keep WordPress exports and generated article archives out of Git.
+/[Ww]ord[Pp]ress*.xml
+/admin/downloads/*.zip
