@@ -146,6 +146,11 @@
       "kind": "P"
     },
     {
+      "date": "18621121",
+      "file": "solar-18621121.kml",
+      "kind": "P"
+    },
+    {
       "date": "18621221",
       "file": "solar-18621221.kml",
       "kind": "P"
@@ -234,6 +239,11 @@
       "date": "18700628",
       "file": "solar-18700628.kml",
       "kind": "P"
+    },
+    {
+      "date": "18700728",
+      "file": "solar-18700728.kml",
+      "kind": "Pb"
     },
     {
       "date": "18701222",
@@ -344,6 +354,11 @@
       "date": "18800707",
       "file": "solar-18800707.kml",
       "kind": "A"
+    },
+    {
+      "date": "18801202",
+      "file": "solar-18801202.kml",
+      "kind": "P"
     },
     {
       "date": "18801231",
@@ -551,6 +566,11 @@
       "kind": "A"
     },
     {
+      "date": "18981213",
+      "file": "solar-18981213.kml",
+      "kind": "P"
+    },
+    {
       "date": "18990111",
       "file": "solar-18990111.kml",
       "kind": "P"
@@ -756,6 +776,11 @@
       "kind": "A"
     },
     {
+      "date": "19161224",
+      "file": "solar-19161224.kml",
+      "kind": "P"
+    },
+    {
       "date": "19170123",
       "file": "solar-19170123.kml",
       "kind": "P"
@@ -891,6 +916,11 @@
       "kind": "T-"
     },
     {
+      "date": "19280617",
+      "file": "solar-19280617.kml",
+      "kind": "Pb"
+    },
+    {
       "date": "19281112",
       "file": "solar-19281112.kml",
       "kind": "P"
@@ -959,6 +989,11 @@
       "date": "19340810",
       "file": "solar-19340810.kml",
       "kind": "A"
+    },
+    {
+      "date": "19350105",
+      "file": "solar-19350105.kml",
+      "kind": "Pe"
     },
     {
       "date": "19350203",
@@ -1168,6 +1203,11 @@
     {
       "date": "19530214",
       "file": "solar-19530214.kml",
+      "kind": "P"
+    },
+    {
+      "date": "19530711",
+      "file": "solar-19530711.kml",
       "kind": "P"
     },
     {
@@ -2331,6 +2371,11 @@
       "kind": "P"
     },
     {
+      "date": "20580621",
+      "file": "solar-20580621.kml",
+      "kind": "Pb"
+    },
+    {
       "date": "20581116",
       "file": "solar-20581116.kml",
       "kind": "P"
@@ -2398,6 +2443,11 @@
     {
       "date": "20650205",
       "file": "solar-20650205.kml",
+      "kind": "P"
+    },
+    {
+      "date": "20650703",
+      "file": "solar-20650703.kml",
       "kind": "P"
     },
     {
@@ -2599,6 +2649,11 @@
       "date": "20830216",
       "file": "solar-20830216.kml",
       "kind": "P"
+    },
+    {
+      "date": "20830715",
+      "file": "solar-20830715.kml",
+      "kind": "Pe"
     },
     {
       "date": "20830813",
